@@ -1,0 +1,33 @@
+{
+    "random_state": 42,
+    "test_size": 0.2,
+    "features": [
+        "INV",
+        "TIM",
+        "INQ",
+        "FOR3",
+        "FOR6",
+        "FOR9",
+        "SAL1",
+        "SAL3",
+        "SAL6",
+        "SAL9",
+        "MIN",
+        "RSK1",
+        "OVRP",
+        "SUP1",
+        "SUP2",
+        "OVRA",
+        "RSK2",
+        "RSK3",
+        "RSK4",
+        "RSK5",
+        "RSK6"
+    ],
+    "target": "BO",
+    "training_rows": 1543948,
+    "testing_rows": 385987,
+    "positive_training_rows": 11185,
+    "positive_testing_rows": 2796,
+    "note": "All benchmark models use the same stratified split. These results are separate from the existing production CatBoost metrics."
+}
